@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently building MERN Project's
 
-- 💬 Ask me about **MERN**
+- 💬 You can contact me for your next **project**
 
 - 📫 How to reach me **yparmodyadav@gmail.com**
   
